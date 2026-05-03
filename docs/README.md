@@ -1,6 +1,6 @@
 # MapShift-2D technical reference
 
-Run the commands below from the repository root. This reference covers the 2D study configurations, baselines, evaluation records, and generated outputs. The [artifact evaluation guide](../ARTIFACT_EVALUATION.md) lists reproduction steps and expected outputs. Earlier design and release notes are in [internal/](internal/).
+Run the commands below from the repository root. This reference covers the 2D study configurations, baselines, evaluation records, and generated outputs. The [artifact evaluation guide](../ARTIFACT_EVALUATION.md) lists reproduction steps and expected outputs.
 
 ## Artifact Overview
 
@@ -719,7 +719,6 @@ scripts/
 
 docs/
   README.md          MapShift-2D technical reference
-  internal/          Historical planning notes, superseded by this README and configs
 ```
 
 ## Troubleshooting
