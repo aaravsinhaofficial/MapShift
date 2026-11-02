@@ -6,27 +6,6 @@ Aarav Sinha · NeurIPS 2026, Evaluations and Datasets Track
 
 Can an agent find a detour when a familiar passage closes? In MapShift, an agent explores without reward, then faces planning, inference, or adaptation tasks after one property of the world changes. Each edited world is paired with its unchanged counterpart. This controlled post-intervention evaluation (CPE) tests changes in distance, connectivity, movement dynamics, or the meaning of cues.
 
-## Quick start
-
-The commands below run the MapShift-2D reference benchmark with Python 3.10 or newer. This example prints a two-room world and one edit from each of the four intervention families.
-
-```bash
-git clone https://github.com/aaravsinhaofficial/MapShift.git
-cd MapShift
-python3 -m venv .venv
-source .venv/bin/activate
-python -m pip install -e .
-python scripts/smoke_map2d.py --motif two_room_connector --seed 13 --severity 2
-```
-
-The default smoke study runs a small evaluation on CPU.
-
-```bash
-python scripts/build_benchmark.py --output-dir outputs/quickstart --print-summary
-```
-
-The smoke study uses severity 0 (no change) and writes tables and figures to `outputs/quickstart/paper_outputs/`. For the full 2D experiments, see the [reproduction guide](ARTIFACT_EVALUATION.md#full-reproduction) and [technical reference](docs/README.md).
-
 ## Selected results
 
 **MapShift-2D (Figure 3).** Across eight held-out layouts, updating the map scored 0.102 higher than reusing it when the world stayed the same. The gap grew to **0.304** when routes changed and **0.724** when cue meanings changed.
