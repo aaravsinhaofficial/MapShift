@@ -1,6 +1,16 @@
 # MapShift: Controlled Post-Intervention Evaluation for Embodied World Models
 
-Aarav Sinha · NeurIPS 2026, Evaluations and Datasets Track
+## Citation
+
+```bibtex
+@inproceedings{sinha2026mapshift,
+  author    = {Sinha, Aarav},
+  title     = {{MapShift}: Controlled Post-Intervention Evaluation for Embodied World Models},
+  booktitle = {Advances in Neural Information Processing Systems},
+  year      = {2026},
+  url       = {https://neurips.cc/virtual/2026/loc/sydney/poster/139852}
+}
+```
 
 [Camera-ready paper (PDF)](paper.pdf) · [Conference page](https://neurips.cc/virtual/2026/loc/sydney/poster/139852)
 
@@ -17,17 +27,5 @@ Can an agent find a detour when a familiar passage closes? In MapShift, an agent
 With the learned model and planner held fixed, the system that wrote observations directly into its map led by 4.1 percentage points in unchanged houses. After relocation, the system that reconstructed its map from recurrent state led by 22.4 points.
 
 ![Figure 4. Target relocation increases the benefit of local map updates and reverses the ranking of two ways to build the learned model’s planning map.](docs/figures/procthor-target-relocation.png)
-
-## Citation
-
-```bibtex
-@inproceedings{sinha2026mapshift,
-  author    = {Sinha, Aarav},
-  title     = {{MapShift}: Controlled Post-Intervention Evaluation for Embodied World Models},
-  booktitle = {Advances in Neural Information Processing Systems},
-  year      = {2026},
-  url       = {https://neurips.cc/virtual/2026/loc/sydney/poster/139852}
-}
-```
 
 The code is licensed under [MIT](LICENSE) and generated benchmark outputs under [CC BY 4.0](THIRD_PARTY_LICENSES.md).
