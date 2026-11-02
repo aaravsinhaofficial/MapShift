@@ -12,9 +12,9 @@
 }
 ```
 
-[Camera-ready paper (PDF)](paper.pdf) · [Conference page](https://neurips.cc/virtual/2026/loc/sydney/poster/139852)
+[Camera-ready paper (PDF)](paper.pdf), [Conference page](https://neurips.cc/virtual/2026/loc/sydney/poster/139852)
 
-Can an agent find a detour when a familiar passage closes? In MapShift, an agent explores without reward, then faces planning, inference, or adaptation tasks after one property of the world changes. Each edited world is paired with its unchanged counterpart. This controlled post-intervention evaluation (CPE) tests changes in distance, connectivity, movement dynamics, or the meaning of cues.
+MapShift, our evaluation protocol, asks a simple question: is it possible for an agent to find a detour, when a familiar passage to it closes? In MapShift, we let an agent explore without reward, then face planning, inference, or adaptation tasks, but only after one property of the world changes. Furthermore, each edited world is paired with its unchanged counterpart, allowing us to (through controlled post-intervention evaluation (CPE)) test changes in distance, connectivity, movement dynamics, or the meaning of cues.
 
 ## Selected results
 
