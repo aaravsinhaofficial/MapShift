@@ -69,6 +69,20 @@ class Map2DGridTests(unittest.TestCase):
         replayed = generator.replay_from_manifest(result.manifest)
         self.assertEqual(replayed.to_dict(), result.environment.to_dict())
 
+    def test_bridge_endpoints_have_stable_component_order(self) -> None:
+        bundle = load_release_bundle(ROOT_CONFIG)
+        generator = Map2DGenerator(bundle.env2d)
+        intervention = build_intervention("topology", bundle.interventions.families["topology"])
+        for motif, seed in (("disconnected_subregion", 800), ("broken_bridge_islands", 2300)):
+            with self.subTest(motif=motif):
+                base = generator.generate(seed=seed, motif_tag=motif).environment
+                anchors = [min(component) for component in base.connected_components()]
+                self.assertEqual(len(anchors), 2)
+                self.assertEqual(anchors, sorted(anchors))
+                result = intervention.apply(base, severity=1, seed=seed + 1)
+                expected = f"bridge_components:{anchors[0]}:{anchors[1]}"
+                self.assertEqual(result.environment.metadata["topology_shift"]["applied_operations"], [expected])
+
     def test_no_op_intervention_equivalence(self) -> None:
         bundle = load_release_bundle(ROOT_CONFIG)
         generator = Map2DGenerator(bundle.env2d)
