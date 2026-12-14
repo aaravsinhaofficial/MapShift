@@ -404,7 +404,8 @@ class Map2DEnvironment:
         unseen = set(self.nodes)
         components: list[set[str]] = []
         while unseen:
-            seed = next(iter(unseen))
+            # Bridge direction affects the cells of L-shaped corridors.
+            seed = min(unseen)
             component = {node_id for node_id in self.nodes if self.reachable(seed, node_id)}
             components.append(component)
             unseen -= component
